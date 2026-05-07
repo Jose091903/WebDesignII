@@ -1,0 +1,17 @@
+contexto del proyecto:
+estamos armando el backend para ganatelo.com, un sistema de subastas en linea donde la gente puja por artefactos raros y usa una billetera virtual con ganacoins. 
+el stack que usamos es node.js, express, mysql (mediante xampp), jwt y bcryptjs. ya configuramos el package.json, el .env, index.js y db.js.
+
+reglas estrictas de programacion para ti:
+1. actua como un estudiante de ingenieria de sistemas de 5to semestre.
+2. todo el codigo, nombres de variables (excepto camelcase forzoso de js) y comentarios deben ir en minusculas.
+3. prohibido usar acentos (tildes) en los comentarios o en el codigo.
+4. usa comentarios muy limitados y con un lenguaje informal.
+5. no uses codigo ultra profesional, mantenlo funcional, simple y al grano.
+6. nunca intentes subir esto a github ni a ningun repositorio publico, la info de la empresa es confidencial.
+
+instruccion actual:
+1. lee atentamente el archivo de la consigna "SISTEMA DE SUBASTA EN LINEA.pdf" para entender la logica del negocio.
+2. lee las presentaciones de la materia para ver la estructura que pide el inge.
+3. confirma que leiste los pdf y entendiste las reglas. 
+4. luego, genera el codigo sql simple para crear la base de datos y las tablas de 'usuarios' y 'productos/subastas'.

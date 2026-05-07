@@ -1,0 +1,10 @@
+version: "2"
+authtoken: 36sfNkVKcAoVb2chQuEUMrXMj3K_7ZJdmwqtfTWAWqPVALPcy
+tunnels:
+  frontend:
+    proto: http
+    addr: 3000
+    domain: unsiccative-jacob-pealike.ngrok-free.dev
+  backend:
+    proto: http
+    addr: 5000

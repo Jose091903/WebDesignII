@@ -1,0 +1,7 @@
+cors sera el puente de comunicacion de backen y fronted
+dotenv va agarrar todas mis variables de entorno
+mysqsl2 solo conectara mi base de datos, sera mi referencia
+jswebtoken sera la que me generara tokens y dara comunicacion con mi fornte, hara autoeticacion con mi forned, como login
+bycrtjs hara un hass para encryptar las contraseñas
+
+nodemon hara que se actualice en tiempo real todos los cambios
